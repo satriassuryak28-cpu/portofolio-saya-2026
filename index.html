@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>DevPortfolio | Anak Programmer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;600;700&family=Syne:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- Noise Overlay -->
+  <div class="noise"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <span class="bracket">&lt;</span>
+      <span class="logo-text">DEV</span>
+      <span class="bracket">/&gt;</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#hero" data-text="Home">Home</a></li>
+      <li><a href="#about" data-text="About">About</a></li>
+      <li><a href="#contact" data-text="Contact">Contact</a></li>
+    </ul>
+    <div class="nav-status">
+      <span class="status-dot"></span>
+      <span>Available for work</span>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-grid-bg"></div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-icon">⚡</span>
+        <span>Full Stack Developer</span>
+      </div>
+      <h1 class="hero-title">
+        <span class="line-1">Halo, Aku</span>
+        <span class="line-2 glitch" data-text="Rizky Pratama">Satria Surya K.</span>
+        <span class="line-3">— Anak Programmer.</span>
+      </h1>
+      <p class="hero-sub">
+        Saya membangun hal-hal keren di internet. Dari backend yang solid sampai frontend yang eye-catching. Code adalah seni.
+      </p>
+      <div class="hero-cta">
+        <a href="#contact" class="btn-secondary">Hubungi Saya</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-num" data-count="2">2</span>
+          <span class="stat-label">Proyek Selesai</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-count="1">1</span>
+          <span class="stat-label">Tahun Pengalaman</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-count="5">5</span>
+          <span class="stat-label">Tech Stack</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="code-window">
+        <div class="window-header">
+          <div class="window-dots">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+          </div>
+          <span class="window-title">portfolio.js</span>
+        </div>
+        <div class="code-content" id="codeTyper"></div>
+      </div>
+      <div class="floating-tags">
+        <span class="tag" style="--delay:0.4s">Python</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="section-header">
+      <span class="section-num">01</span>
+      <h2>Tentang Saya</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="about-grid">
+      <div class="about-image-wrap">
+        <div class="about-image">
+          <div class="avatar-placeholder">
+              <img src="WhatsApp Image 2026-02-22 at 19.46.04.jpeg" alt="Foto Saya" class="avatar-img">
+            <span class="avatar-icon">👨‍💻</span>
+          </div>
+          <div class="image-frame"></div>
+          <div class="image-accent"></div>
+        </div>
+        <div class="about-side-info">
+          <div class="info-card">
+            <span class="info-icon">📍</span>
+            <span>Nganjuk, Indonesia</span>
+          </div>
+          <div class="info-card">
+            <span class="info-icon">🎓</span>
+            <span>SMKN 1 NGANJUK</span>
+          </div>
+          <div class="info-card">
+            <span class="info-icon">💼</span>
+            <span>PENGEMBANGAN GIM</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-text">
+        <p class="about-intro">
+          Perjalanan saya di dunia coding dimulai dari rasa penasaran saat belajar HTML di sekolah. Saya adalah siswa SMKN 1 Nganjuk, saat ini masih kelas 10 semester 2, dan sedang aktif belajar dasar-dasar pemrograman.
+        </p>
+        <p>
+         Sekarang saya terus mengembangkan kemampuan saya, terutama di HTML, CSS, JavaScript, dan mulai belajar Python. Meskipun masih pemula, saya senang mencoba hal baru dan tidak takut menghadapi bug yang kadang bikin pusing 🙃 karena dari situ saya jadi lebih paham.
+        </p>
+        <p>
+          Saya percaya bahwa kode yang baik bukan hanya yang bisa berjalan, tapi juga yang rapi, mudah dibaca, dan mudah dikembangkan ke depannya.
+        </p>
+        <div class="about-quote">
+          <span class="quote-mark">"</span>
+          <em>Masih pemula, tapi punya mimpi besar.</em>
+          <span class="quote-author">— sateziy</span>
+        </div>
+<section class="gallery">
+    <h2>Hasil Kerja</h2>
+    <div class="card-container">
+        <div class="photo-card">
+            <img src="Kasir Sembako - Dashboard and 2 more pages - Personal - Microsoft​ Edge 22_02_2026 20_46_53.png" alt="Project Coding">
+            <h3>Kasir Sembako Saya</h3>
+        </div>
+
+        <div class="photo-card">
+            <img src="DevPortfolio _ Anak Programmer and 2 more pages - Personal - Microsoft​ Edge 22_02_2026 20_46_34.png" alt="Saya & Laptop">
+            <h3>Portofolio Saya</h3>
+    </div>
+            <div class="photo-card">
+            <img src="PythonProject – golongan 22_02_2026 21_45_36.png" alt="Saya & Laptop">
+            <h3>Praktek</h3>
+</section>
+    </div>
+  </section>
+
+    <!-- Tech Icons Row -->
+    <div class="tech-icons-row">
+      <div class="tech-icon-item"><span>JS</span><small>JavaScript</small></div>
+      <div class="tech-icon-item"><span>🐍</span><small>Python</small></div>
+      <div class="tech-icon-item"><span>🐬</span><small>MySQL</small></div>
+      <div class="tech-icon-item"><span>🐱</span><small>GitHub</small></div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <div class="section-header">
+      <span class="section-num">04</span>
+      <h2>Kontak</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="contact-wrapper">
+      <div class="contact-left">
+        <h3 class="contact-tagline">Mari Berkolaborasi! 🚀</h3>
+        <p>Ada project kecil atau ide seru? Saya siap bantu dan berkembang bareng 🤩🚀</p>
+        <div class="contact-info">
+          <a href="https://satriasurya595@gmail.com/" class="contact-item">
+            <span class="contact-icon">📧</span>
+            <span>satriasurya595@gmail.com</span>
+          </a>
+          <a href="https://www.instagram.com/satteziy_/" class="contact-item">
+            <span class="contact-icon">☎️</span>
+            <span>https://www.instagram.com/satteziy_/</span>
+          </a>
+          <a href="https://github.com/satriassuryak28-cpu" class="contact-item">
+            <span class="contact-icon">🐱</span>
+            <span>https://github.com/satriassuryak28-cpu</span>
+          </a>
+        </div>
+        <div class="contact-socials">
+          <a href="#" class="social-btn" title="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.942.359.31.678.921.678 1.856 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+          </a>
+          <a href="#" class="social-btn" title="Instagram">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          </a>
+        </div>
+      </div>
+      <form class="contact-form" id="contactForm">
+        <div class="form-group">
+          <label for="name">Nama</label>
+          <input type="text" id="name" placeholder="John Doe" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="john@email.com" required />
+        </div>
+        <div class="form-group">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" placeholder="Kolaborasi Proyek" required />
+        </div>
+        <div class="form-group">
+          <label for="message">Pesan</label>
+          <textarea id="message" rows="5" placeholder="Halo, saya ingin..." required></textarea>
+        </div>
+        <button type="submit" class="btn-send">
+          <span>Kirim Pesan</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2L15 22l-4-9-9-4 20-7z"/></svg>
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-logo">
+        <span class="bracket">&lt;</span>
+        <span> Sateziy</span>
+        <span class="bracket">/&gt;</span>
+      </div>
+      <p class="footer-copy">© 2026 — Dibuat dengan ❤️ dan banyak ☕</p>
+      <div class="footer-right">
+        <a href="#hero" class="back-top">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 15l-6-6-6 6"/></svg>
+          Back to top
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
